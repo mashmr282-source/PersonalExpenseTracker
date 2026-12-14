@@ -1,56 +1,118 @@
-# Welcome to your Expo app 👋
+Personal Expense Tracker
 
-This is an [Expo](https://expo.dev) project created with [`create-expo-app`](https://www.npmjs.com/package/create-expo-app).
+Overview
 
-## Get started
+The Personal Expense Tracker is a mobile application developed using React Native, Expo, TypeScript, and SQLite. It helps users record and manage their daily expenses using a local database.
 
-1. Install dependencies
+Features
 
-   ```bash
-   npm install
-   ```
+Add new expenses with a title, amount, and category.
 
-2. Start the app
+View all saved expenses.
 
-   ```bash
-   npx expo start
-   ```
+Update existing expenses.
 
-In the output, you'll find options to open the app in a
+Delete expenses.
 
-- [development build](https://docs.expo.dev/develop/development-builds/introduction/)
-- [Android emulator](https://docs.expo.dev/workflow/android-studio-emulator/)
-- [iOS simulator](https://docs.expo.dev/workflow/ios-simulator/)
-- [Expo Go](https://expo.dev/go), a limited sandbox for trying out app development with Expo
+Search expenses by title.
 
-You can start developing by editing the files inside the **src/app** directory. This project uses [file-based routing](https://docs.expo.dev/router/introduction).
+Filter expenses by category.
 
-## Get a fresh project
+View total spending based on the selected category and search results.
 
-When you're ready, run:
+Store expense records locally using SQLite.
 
-```bash
-npm run reset-project
-```
+Technologies Used
 
-This command will move the starter code to the **example** directory and create a blank **src/app** directory where you can start developing.
+React Native
 
-### Other setup steps
+Expo
 
-- To set up ESLint for linting, run `npx expo lint`, or follow our guide on ["Using ESLint and Prettier"](https://docs.expo.dev/guides/using-eslint/)
-- If you'd like to set up unit testing, follow our guide on ["Unit Testing with Jest"](https://docs.expo.dev/develop/unit-testing/)
-- Learn more about the TypeScript setup in this template in our guide on ["Using TypeScript"](https://docs.expo.dev/guides/typescript/)
+TypeScript
 
-## Learn more
+Expo SQLite
 
-To learn more about developing your project with Expo, look at the following resources:
+Expo Router
 
-- [Expo documentation](https://docs.expo.dev/): Learn fundamentals, or go into advanced topics with our [guides](https://docs.expo.dev/guides).
-- [Learn Expo tutorial](https://docs.expo.dev/tutorial/introduction/): Follow a step-by-step tutorial where you'll create a project that runs on Android, iOS, and the web.
+Project Structure
 
-## Join the community
+PersonalExpenseTracker/
+├── src/
+│   ├── app/
+│   │   ├── _layout.tsx
+│   │   └── index.tsx
+│   └── db/
+│       └── database.ts
+├── Output_Screens/
+└── README.md
 
-Join our community of developers creating universal apps.
+Installation and Setup
 
-- [Expo on GitHub](https://github.com/expo/expo): View our open source platform and contribute.
-- [Discord community](https://chat.expo.dev): Chat with Expo users and ask questions.
+Clone or download this repository.
+
+Open the project folder in Visual Studio Code.
+
+Install the project dependencies:
+
+npm install
+
+Install Expo SQLite:
+
+npx expo install expo-sqlite
+
+Start the application:
+
+npx expo start
+
+Scan the QR code using Expo Go to run the application on your mobile device.
+
+Database
+
+The application uses a local SQLite database named expenses.db.
+
+The expenses table contains the following columns:
+
+Column
+
+Description
+
+id
+
+Unique expense ID
+
+title
+
+Expense title
+
+amount
+
+Expense amount
+
+category
+
+Expense category
+
+date
+
+Expense date
+
+Expense Categories
+
+Food
+
+Transport
+
+Bills
+
+Other
+
+Screenshots
+
+Application output screenshots are stored in the Output_Screens folder.
+
+Practical Information
+
+Module: Mobile Application Development
+Practical: Tutorial 08 – Local Relational Storage with SQLite
+Academic Year: 2024/2025 (Semester 2)
+Department: Statistics & Computer Science, University of Kelaniya
